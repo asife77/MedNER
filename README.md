@@ -40,9 +40,22 @@ añadiendo su salida como *Input* en Kaggle.
 
 ## Entorno
 
-- Kaggle Notebooks (Python 3.13, imagen por defecto de diciembre de 2026, con
-  `transformers`, `datasets` y `torch` preinstalados).
-- Instalado con pip: `seqeval`, `evaluate`.
+Kaggle Notebooks con una GPU T4 (imagen por defecto de diciembre de 2026).
+Versiones de las librerías:
+
+| Librería | Versión |
+|---|---|
+| Python | 3.13.18 |
+| transformers | 5.20.2 |
+| datasets | 4.8.5 |
+| torch | 2.11.0 |
+| evaluate | 0.4.6 |
+| seqeval | 1.2.2 |
+| numpy | 2.1.3 |
+
+`transformers`, `datasets`, `torch` y `numpy` vienen preinstaladas en Kaggle;
+`seqeval` y `evaluate` se instalan al principio de cada cuaderno con
+`pip install -q seqeval evaluate`.
 
 ## Otros ficheros
 
