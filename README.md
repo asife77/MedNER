@@ -27,6 +27,7 @@ añadiendo su salida como *Input* en Kaggle.
 | 6 | `medner-z2-test.ipynb` | Z2: evalúa G2 y G3 en test, evaluación colapsada a MED, cola larga y matriz de confusión |
 | 7 | `z1-g1-semillas.ipynb` | G1 con las semillas 13 y 7 |
 | 8 | `z2-g2-semillas.ipynb` | G2 con las semillas 13 y 7 |
+| 9 | `analisis-errores-semillas.ipynb` | Tipología automática de errores (Tabla 6), muestra de 20 errores por configuración y media ± desviación de las semillas (Tablas 4 y 5). Solo lee `resultados/`, sin GPU |
 
 ## Configuración
 
@@ -59,9 +60,16 @@ Versiones de las librerías:
 
 ## Otros ficheros
 
+- `resultados/`: predicciones en test guardadas por los cuadernos (`predicciones_test_*.json`, semilla 42, y `semilla_*.json`, semillas 13 y 7), con las que trabaja `analisis-errores-semillas.ipynb`.
 - `figuras/`: figuras del informe (cola larga y matriz de confusión de G2),
-  regeneradas con el código de `medner-z2-test.ipynb` (en el informe, la de cola
-  larga con G2 y G3 en vertical para que quepa en una columna).
+  regeneradas a partir de los mismos datos y código que `medner-z2-test.ipynb`,
+  con otro formato para que se lean en una columna: la de cola larga con G2 y
+  G3 en vertical, y la matriz con letra más grande y la columna NADA al final.
+- `SemGroups_2018.txt`: correspondencia entre tipos y grupos semánticos de UMLS
+  (NLM), necesaria para G2. En Kaggle se añade como *Input*.
+
+**Nota sobre los nombres:** en los cuadernos, el grupo propio de UnknownType se
+llama `MEW`; en el informe y en este README se llama **UNK**. Son lo mismo.
 
 ## Uso de IA
 
